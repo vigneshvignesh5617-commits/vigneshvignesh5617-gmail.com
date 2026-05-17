@@ -21,6 +21,7 @@
 - 💡 I love turning real-world problems into working solutions
 - 🏆 **2x Hackathon Runner-up** — I thrive under pressure and deadlines
 - 🥈 **Tech Tank Fest Runner-up** — Vivekananda College Tech Fest
+- 🌟 **Google Gemini Student Ambassador**
 - 📍 Based in **Puttur, Karnataka, India**
 
 ---
@@ -72,6 +73,7 @@
 | 🎯 | **Tech Tank Fest Runner-up** — Vivekananda College |
 | 🔧 | Built an IoT Gas Monitoring System from scratch |
 | 💻 | Full Stack Developer working across MERN, MEAN & PERN stacks |
+| 🌟 | **Google Gemini Student Ambassador** |
 
 ---
 
